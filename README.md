@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-udaipur-resume-template?ref=github)
 
-![IIM Udaipur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25968-4bc3-745b-8d3d-6ce43983a853/1796801311447.webp)
+![IIM Udaipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25968-4bc3-745b-8d3d-6ce43983a853/1796801311447.webp)
 
 [Download the sample PDF](iim-udaipur-resume-template.pdf)
 
